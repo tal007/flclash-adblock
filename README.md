@@ -5,6 +5,15 @@
 解决的核心痛点：直接引用第三方规则集的 raw 地址，**上游一改名/换路径就静默失效**。
 本方案把规则**构建成你自己的产物、发布到你自己仓库的固定地址**，从此 URL 永不失效。
 
+## 本仓库的稳定地址
+
+```
+https://github.com/tal007/flclash-adblock/releases/download/ruleset/adblock.mrs
+https://github.com/tal007/flclash-adblock/releases/download/ruleset/adblock.txt
+```
+
+`flclash-override.js` 已指向本仓库的 Release。
+
 ---
 
 ## 它做什么
