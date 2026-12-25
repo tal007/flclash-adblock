@@ -24,7 +24,7 @@ jobs:
 
       - name: 下载 mihomo 内核（用于把文本转成 .mrs）
         env:
-        GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           URL=$(python3 - <<'PY'
